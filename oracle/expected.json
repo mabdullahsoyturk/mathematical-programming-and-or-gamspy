@@ -1,0 +1,289 @@
+{
+ "models/instructive_code/dijkstra_shortest_path.py": {
+  "source": "instructive-code/networkx example - Dijkstra's Algorithm.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 19,
+   "path": [
+    "a",
+    "b",
+    "d",
+    "e",
+    "g"
+   ]
+  }
+ },
+ "models/instructive_code/kruskal_spanning_tree.py": {
+  "source": "instructive-code/networkx example - Kruskal's algorithm.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 10.0
+  }
+ },
+ "models/instructive_code/linear_optimization_polygons.py": {
+  "source": "instructive-code/linear-optimization-gifs-function.ipynb",
+  "kind": "derived",
+  "note": "Largest value over the corner points.",
+  "expected": {
+   "quadrilateral_1_1": 5,
+   "pentagon_1_1": 5,
+   "pentagon_2_1": 9,
+   "pentagon_2_3": 13
+  }
+ },
+ "models/instructive_code/rosenbrock.py": {
+  "source": "instructive-code/Nonlinear Programming - Algorithm Comparison.ipynb",
+  "kind": "executed",
+  "note": "The notebook's functions minimized with Newton-CG from a starting point drawn with numpy seed 0. The result agrees with the known minimum 0 at x = 1 to 1e-12, which is used as reference.",
+  "expected": {
+   "objective": 0,
+   "conopt": 0,
+   "x": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "models/instructive_code/tsp_asymmetric.py": {
+  "source": "instructive-code/TSP-Assymetric.ipynb",
+  "kind": "executed",
+  "note": "The saved log of the first model shows 341.336893. The saved output of the second model is from a run with the 415 cities of the other notebook. It was run again with the 50 cities; the starting tour of the simulated annealing package is replaced by the tour 0, 1, 2, ...",
+  "expected": {
+   "objective": 341.3368929169809,
+   "tour": 783.5062509601264
+  }
+ },
+ "models/instructive_code/tsp_class_exercises.py": {
+  "source": "instructive-code/TSP Heuristics - Class Exercise - Simulated Annealing Optimal Move.ipynb",
+  "kind": "derived",
+  "note": "Dynamic programming and enumeration; the notebooks print no optimal tour. The distance table of 'Optimal' lacks the outer brackets, so its cell fails when it is run.",
+  "expected": {
+   "objective": 348.14639549000003,
+   "five_cities": 25
+  }
+ },
+ "models/instructive_code/tsp_compare_algorithms.py": {
+  "source": "instructive-code/TSP-Compare Algorithms.ipynb",
+  "kind": "executed",
+  "note": "The notebook was run with n = 62. The saved log for n = 415 shows 1528.830220; that instance has 85905 variables, too many for the free Gurobi license.",
+  "expected": {
+   "objective": 685.1993218858456,
+   "cities": 62
+  }
+ },
+ "models/optimization_examples/absolute_value.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/absolute_value_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 7.0,
+   "x": 5
+  }
+ },
+ "models/optimization_examples/airline_maxflow.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/airline_maxflow_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 9.0
+  }
+ },
+ "models/optimization_examples/assignment_problem.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/assignment_problem_pulp.ipynb",
+  "kind": "executed",
+  "note": "The Solver report saved in assignment-problem-excel.xlsx shows 129, which does not belong to the costs in the workbook; the assignment stored in its sheet is the optimal one with cost 98.",
+  "expected": {
+   "objective": 98.0,
+   "assignment": [
+    [
+     "person1",
+     "task2"
+    ],
+    [
+     "person2",
+     "task3"
+    ],
+    [
+     "person3",
+     "task1"
+    ]
+   ]
+  }
+ },
+ "models/optimization_examples/bakery_production.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/bakery_production_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 63.5
+  }
+ },
+ "models/optimization_examples/diet_problem.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/diet_problem_pulp.ipynb",
+  "kind": "executed",
+  "note": "workbook: Solver report saved in diet-problem.xlsx, which uses continuous amounts.",
+  "expected": {
+   "objective": 5.5,
+   "workbook": 5.34375
+  }
+ },
+ "models/optimization_examples/diet_problem_next.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/diet_problem_next_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 6.5
+  }
+ },
+ "models/optimization_examples/knapsack.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/knapsack_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 15.0,
+   "items": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  }
+ },
+ "models/optimization_examples/knapsack_capital_allocation.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/knapsack-capital-allocation-pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 150000.0
+  }
+ },
+ "models/optimization_examples/knapsack_three_two_one.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/knapsack-three-two-one-pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 56.0
+  }
+ },
+ "models/optimization_examples/machine_assignment.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/machine_assignment_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 13.0
+  }
+ },
+ "models/optimization_examples/min_coins.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/min_coins_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 7.0
+  }
+ },
+ "models/optimization_examples/multi_period_investment.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/multi_period_investment_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 48000.0
+  }
+ },
+ "models/optimization_examples/multicommodity_flow.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/multicommodity_flow_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 45.0
+  }
+ },
+ "models/optimization_examples/multicommodity_sourcesink.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/multicommodity_sourcesink_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 51.0
+  }
+ },
+ "models/optimization_examples/network_flow.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/network_flow_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 180.0
+  }
+ },
+ "models/optimization_examples/production_10period.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/production_10period_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 1240.0
+  }
+ },
+ "models/optimization_examples/production_overtime.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/production_overtime_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 1290.0
+  }
+ },
+ "models/optimization_examples/production_planning.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/production_planning_pulp.ipynb",
+  "kind": "executed",
+  "note": "workbook: Solver report saved in production-planning-excel.xlsx, which starts with 3 units in stock.",
+  "expected": {
+   "objective": 160.0,
+   "workbook": 130
+  }
+ },
+ "models/optimization_examples/school_bus.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/school_bus_pulp.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 325.0
+  }
+ },
+ "models/optimization_examples/work_scheduling.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/work_scheduling_pulp.ipynb",
+  "kind": "executed",
+  "note": "relaxation: first Solver report saved in work_scheduling_excel.xlsx.",
+  "expected": {
+   "objective": 8.0,
+   "relaxation": 7.333333333333333
+  }
+ },
+ "models/optimization_examples/work_scheduling_extended.py": {
+  "source": "Intro-Math-Programming/baseText/optimization/optimization-examples/work_scheduling_extended_pulp.ipynb",
+  "kind": "executed",
+  "note": "workbook: Solver report saved in work_scheduling_excel_extended.xlsx, without a limit on part-time work.",
+  "expected": {
+   "objective": 37.0,
+   "workbook": 36
+  }
+ }
+}
